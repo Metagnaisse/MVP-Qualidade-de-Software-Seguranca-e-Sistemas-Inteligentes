@@ -50,11 +50,11 @@ form.addEventListener("submit", async (evento) => {
     escala.classList.add(alta ? "alta" : "baixa");
     titulo.textContent = alta ? "IDESE ≥ 0,650" : "IDESE < 0,650";
     descricao.textContent = alta
-      ? "Classe 1 · O município provavelmente atingiu ou superou o corte."
-      : "Classe 0 · O município provavelmente ficou abaixo do corte.";
+      ? "Classe 1. O modelo estima que o município atingiu ou superou 0,650."
+      : "Classe 0. O modelo estima que o município ficou abaixo de 0,650.";
   } catch {
     if (pedido !== versao) return;
     limparResultado();
-    erro.textContent = "Falha ao consultar o modelo. Confira os dados e o servidor.";
+    erro.textContent = "Não foi possível obter a estimativa. Verifique se o servidor está em execução.";
   }
 });
