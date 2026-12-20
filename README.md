@@ -1,7 +1,7 @@
-# IDESE dos municípios do Rio Grande do Sul
+# MVP de Qualidade de Software, Segurança e Sistemas Inteligentes
 
 **Willian Pedroso Moraes**  
-PUC-Rio | Engenharia de Software | MVP de Qualidade de Software, Segurança e Sistemas Inteligentes
+PUC-Rio | Engenharia de Software | IDESE dos municípios do Rio Grande do Sul
 
 [Abrir o estudo no Colab](https://colab.research.google.com/github/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/blob/main/IDESE.ipynb) · [Consultar o notebook](IDESE.ipynb) · [Baixar os dados](https://raw.githubusercontent.com/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/main/base_idese.csv)
 
