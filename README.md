@@ -1,4 +1,4 @@
-# MVP de Qualidade de Software, Segurança e Sistemas Inteligentes
+# MVP - Sprint Qualidade de Software, Segurança e Sistemas Inteligentes
 
 **Willian Pedroso Moraes**  
 PUC-Rio | Engenharia de Software | IDESE dos municípios do Rio Grande do Sul
