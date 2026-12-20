@@ -1,0 +1,38 @@
+* { box-sizing: border-box }
+body { margin: 0 auto; width: min(100% - 40px, 1000px); color: #15374a; background: #f5f8f8; font: 17px/1.45 Arial, sans-serif }
+header { display: flex; align-items: center; gap: 12px; padding: 24px 0; border-bottom: 1px solid #ccdada; font-weight: bold; font-size: 21px }
+svg { color: #087667 }
+header span { margin-left: auto; font-size: 15px; font-weight: normal }
+h1 { margin: 36px 0 5px; font-size: clamp(32px,4vw,46px); letter-spacing: -1.5px }
+h2, p { margin: 0 }
+p, footer { color: #496171 }
+.painel { display: grid; grid-template-columns: 1.1fr 1fr; margin: 30px 0 19px; border-radius: 20px; background: white; box-shadow: 0 6px 30px #1837480e; overflow: hidden }
+form, section { padding: 38px }
+form p { margin: 5px 0 20px; font-size: 16px }
+label, .acoes, .marcas { display: flex; align-items: center; justify-content: space-between }
+label { font-weight: bold; margin: 14px 0 }
+input { font: inherit; font-weight: normal; border: 1px solid #a3b6ba; padding: 11px 16px; border-radius: 8px; width: 54%; background: #fafcfc; color: inherit }
+input:focus, button:focus-visible { outline: 3px solid #60c2ae }
+.acoes { margin-top: 28px; gap: 12px }
+button { font: inherit; cursor: pointer; border: 0; border-radius: 9px; color: #14595a; background: #e9f4f2; padding: 13px 20px; font-weight: bold }
+button[type=submit] { flex: 1; color: white; background: #087465 }
+button:hover { filter: brightness(.93) }
+button span { margin-left: 10px }
+#erro:not(:empty) { color: #aa2d21; margin-top: 14px }
+section { display: flex; flex-direction: column; justify-content: center; background: #11364a; color: #fff }
+.ano { color: #86e5c7; font-weight: bold; font-size: 14px; letter-spacing: 1.8px }
+section h2 { margin: 14px 0 34px; font-size: clamp(26px,3vw,34px); letter-spacing: -1px }
+.escala { display: grid; grid-template-columns: 65fr 35fr; gap: 5px }
+.escala div { border-radius: 4px; height: 13px; background: #486676 }
+.baixa div:first-child { background: #ffc681 }
+.alta div:last-child { background: #76e4bf }
+.marcas { position: relative; margin: 9px 0 23px; font-size: 15px }
+.marcas b { position: absolute; left: 65%; transform: translateX(-50%) }
+section p { color: #daebf1; min-height: 3em }
+footer { font-size: 14px; margin-bottom: 25px }
+@media (max-width: 760px) {
+  .painel { grid-template-columns: 1fr }
+  section, form { padding: 24px 20px }
+  button { padding: 12px }
+  header span { font-size: 13px }
+}

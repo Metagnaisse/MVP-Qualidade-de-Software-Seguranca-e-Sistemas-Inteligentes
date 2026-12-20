@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDESE RS | Classificação municipal</title>
+  <link rel="stylesheet" href="/static/estilo.css">
+  <script defer src="/static/app.js"></script>
+</head>
+<body>
+  <header>
+    <svg viewBox="0 0 36 36" width="35" aria-hidden="true" fill="currentColor">
+      <rect x="1" y="19" width="9" height="16" rx="2"/>
+      <rect x="13" y="10" width="9" height="25" rx="2"/>
+      <rect x="25" y="1" width="9" height="34" rx="2"/>
+    </svg>
+    IDESE RS <span>Estudo municipal</span>
+  </header>
+  <main>
+    <h1>Classificação municipal</h1>
+    <p>Com os três índices de 2023, estime se o município atingiu o IDESE de 0,650 em 2024.</p>
+    <div class="painel">
+      <form id="formulario">
+        <h2>Índices de 2023</h2>
+        <p id="ajuda">Preencha os três campos com valores de 0 a 1.</p>
+        <label>Educação<input name="Bloco_Educacao" placeholder="0,600" required></label>
+        <label>Renda<input name="Bloco_Renda" placeholder="0,480" required></label>
+        <label>Saúde<input name="Bloco_Saude" placeholder="0,720" required></label>
+        <div class="acoes">
+          <button type="submit">Classificar <span>→</span></button>
+          <button type="reset">Limpar</button>
+        </div>
+        <div role="alert" id="erro"></div>
+      </form>
+      <section aria-live="polite">
+        <div class="ano">ESTIMATIVA PARA 2024</div>
+        <h2 id="resultado">Aguardando dados</h2>
+        <div class="escala" aria-hidden="true"><div></div><div></div></div>
+        <div class="marcas"><span>0</span><b>0,650</b><span>1</span></div>
+        <p id="descricao">O modelo indica em qual das duas faixas o IDESE deve ficar.</p>
+      </section>
+    </div>
+    <footer>Simulação acadêmica com 497 municípios do RS. Para uso oficial, consulte o IDESE publicado.</footer>
+  </main>
+</body>
+</html>
