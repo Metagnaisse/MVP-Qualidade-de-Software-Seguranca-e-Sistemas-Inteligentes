@@ -3,11 +3,11 @@
 **Willian Pedroso Moraes**  
 PUC-Rio | Engenharia de Software | IDESE dos municípios do Rio Grande do Sul
 
-[Abrir o estudo no Colab](https://colab.research.google.com/github/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/blob/main/IDESE.ipynb) · [Consultar o notebook](IDESE.ipynb) · [Baixar os dados](https://raw.githubusercontent.com/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/main/base_idese.csv)
+[Abrir no Colab](https://colab.research.google.com/github/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/blob/main/IDESE.ipynb) · [Baixar os dados](https://raw.githubusercontent.com/Metagnaisse/MVP-Qualidade-de-Software-Seguranca-e-Sistemas-Inteligentes/main/base_idese.csv)
 
 Em 2023, Tapera e Itatiba do Sul tinham praticamente o mesmo Índice de Desenvolvimento Socioeconômico (IDESE). Um ano depois, o índice de Tapera chegou a 0,669 e o de Itatiba do Sul ficou em 0,619.
 
-Neste trabalho, usei os índices de Educação, Renda e Saúde de 2023 para estimar quais municípios gaúchos atingiram pelo menos 0,650 em 2024. O valor de 0,650 é o ponto de corte que escolhi para o exercício. A aplicação estima a faixa em que o município ficou. Os valores observados podem ser consultados no [IdeseVis](https://idesevis.dee.rs.gov.br/).
+Neste trabalho, usei os índices de Educação, Renda e Saúde de 2023 para estimar quais municípios gaúchos atingiram pelo menos 0,650 em 2024. O valor de 0,650 é o ponto de corte que escolhi para o exercício. A aplicação estima a faixa em que o município ficou. Os valores observados podem ser consultados na plataforma [IdeseVis](https://idesevis.dee.rs.gov.br/).
 
 ## Como executar a aplicação
 
